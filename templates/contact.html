@@ -1,0 +1,625 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us - Najm Air Ltd - The Star of the Skies{% endblock %}
+
+{% block page_css %}
+<link href="{% static 'css/pages/contact.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block page_js %}
+<script src="{% static 'js/pages/contact.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="banner-wrapper contact-hero">
+    <div class="home-banner">
+        <video autoplay loop muted playsinline aria-label="Background video showcasing Najm Air aviation excellence">
+            <source src="{% static 'images/Najm.mp4' %}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1 style="font-family: nevermind-display-bold, sans-serif; color: white;">Contact Najm Air</h1>
+                <p class="lead" style="font-family: nevermind-display-regular, sans-serif; color: white;">
+                    Ready to take flight with Africa's Star of the Skies? We're here to illuminate your journey.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact-form" class="btn btn-hero-primary">
+                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                    </a>
+                    <a href="#contact-info" class="btn btn-hero-secondary">
+                        <i class="fas fa-info-circle me-2"></i>Contact Info
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Success Message -->
+<div class="container mt-4">
+    <div class="contact-success" id="success-message">
+        <i class="fas fa-check-circle success-icon"></i>
+        <h4>Message Sent Successfully!</h4>
+        <p>Thank you for contacting Najm Air. We'll get back to you within 24 hours.</p>
+    </div>
+</div>
+
+<!-- Main Contact Section -->
+<section class="contact-main">
+    <div class="container">
+        <div class="contact-grid">
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <div class="contact-form-header">
+                    <h2>Send Us a Message</h2>
+                    <p>Have questions about our services? We're here to help illuminate your travel plans.</p>
+                </div>
+                
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="firstName" class="form-label">First Name *</label>
+                                <input type="text" class="form-control" id="firstName" name="firstName" required>
+                                <div class="invalid-feedback">Please provide your first name.</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="lastName" class="form-label">Last Name *</label>
+                                <input type="text" class="form-control" id="lastName" name="lastName" required>
+                                <div class="invalid-feedback">Please provide your last name.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                                <div class="invalid-feedback">Please provide a valid email address.</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="phone" name="phone">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject *</label>
+                        <select class="form-select" id="subject" name="subject" required>
+                            <option value="" selected disabled>Select a subject</option>
+                            <option value="flight-booking">Flight Booking</option>
+                            <option value="group-travel">Group Travel</option>
+                            <option value="charter-services">Private Charter</option>
+                            <option value="hajj-umrah">Hajj & Umrah Services</option>
+                            <option value="cargo-services">Cargo Services</option>
+                            <option value="careers">Careers</option>
+                            <option value="partnership">Partnership Opportunities</option>
+                            <option value="feedback">Feedback & Complaints</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div class="invalid-feedback">Please select a subject.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message *</label>
+                        <textarea class="form-control form-textarea" id="message" name="message" rows="6" 
+                                  placeholder="Tell us how we can help you..." required></textarea>
+                        <div class="invalid-feedback">Please provide your message.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                            <label class="form-check-label" for="newsletter">
+                                Subscribe to our newsletter for flight deals and updates
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submit-btn">
+                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info-wrapper" id="contact-info">
+                <div class="contact-info-header">
+                    <h2>Get In Touch</h2>
+                    <p>Multiple ways to reach Africa's Star of the Skies</p>
+                </div>
+
+                <div class="contact-methods">
+                    <!-- Phone -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Call Us</h4>
+                            <p>Speak directly with our customer service team</p>
+                            <a href="tel:+2342013301919">+234 201 330 1919</a>
+                            <br>
+                            <a href="tel:+2342013301920">+234 201 330 1920</a>
+                            <p class="mt-2"><small>Available 24/7 for urgent matters</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <p>Send us your inquiries and we'll respond promptly</p>
+                            <a href="mailto:info@najmairlines.com">info@najmairlines.com</a>
+                            <br>
+                            <a href="mailto:bookings@najmairlines.com">bookings@najmairlines.com</a>
+                            <br>
+                            <a href="mailto:support@najmairlines.com">support@najmairlines.com</a>
+                        </div>
+                    </div>
+
+                    <!-- Office -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Visit Us</h4>
+                            <p>Our headquarters in Abuja, Nigeria</p>
+                            <p>
+                                05 Justice Clara Ogunbiyi Street,<br>
+                                Asokoro, FCT Abuja,<br>
+                                Nigeria
+                            </p>
+                            <p><small>Open Monday - Friday: 8:00 AM - 6:00 PM</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Follow Us</h4>
+                            <p>Stay connected with Najm Air on social media</p>
+                            <div class="social-links mt-3">
+                                <a href="https://facebook.com/najmairltd" title="Facebook" aria-label="Facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="https://twitter.com/najmairltd" title="Twitter" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://instagram.com/najmairltd" title="Instagram" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://linkedin.com/company/najmairltd" title="LinkedIn" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="https://youtube.com/@najmairltd" title="YouTube" aria-label="YouTube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Hours -->
+                <div class="business-hours">
+                    <h5>Business Hours</h5>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">8:00 AM - 6:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Saturday</span>
+                            <span class="time">9:00 AM - 4:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Sunday</span>
+                            <span class="time">10:00 AM - 2:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Emergency</span>
+                            <span class="time">24/7 Available</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section class="map-section">
+    <div class="container">
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.238389999999!2d7.518474!3d9.042575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMDInMzMuMyJOIDfCsDMxJzA2LjUiRQ!5e0!3m2!1sen!2sng!4v1234567890" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-overlay">
+                <h4>Najm Air Headquarters</h4>
+                <p>
+                    <i class="fas fa-map-marker-alt text-lavender me-2"></i>
+                    05 Justice Clara Ogunbiyi Street<br>
+                    Asokoro, FCT Abuja<br>
+                    Nigeria
+                </p>
+                <p>
+                    <i class="fas fa-clock text-lavender me-2"></i>
+                    Mon-Fri: 8AM-6PM<br>
+                    Sat: 9AM-4PM
+                </p>
+                <a href="https://maps.google.com/?q=05+Justice+Clara+Ogunbiyi+Street,Asokoro,Abuja,Nigeria" 
+                   class="btn btn-sm btn-primary mt-2" target="_blank">
+                    <i class="fas fa-directions me-1"></i>Get Directions
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Regional Offices -->
+<section class="regional-offices py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Our Regional Offices</h2>
+            <p class="lead">Connect with Najm Air across Africa and beyond</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="office-card">
+                    <div class="office-header">
+                        <i class="fas fa-city text-primary"></i>
+                        <h5>Lagos Office</h5>
+                    </div>
+                    <div class="office-body">
+                        <p>Murtala Mohammed International Airport<br>Ikeja, Lagos, Nigeria</p>
+                        <a href="tel:+23414456789">+234 1 445 6789</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="office-card">
+                    <div class="office-header">
+                        <i class="fas fa-city text-primary"></i>
+                        <h5>Kano Office</h5>
+                    </div>
+                    <div class="office-body">
+                        <p>Mallam Aminu Kano International Airport<br>Kano, Nigeria</p>
+                        <a href="tel:+23464456789">+234 64 456 789</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="office-card">
+                    <div class="office-header">
+                        <i class="fas fa-kaaba text-primary"></i>
+                        <h5>Jeddah Office</h5>
+                    </div>
+                    <div class="office-body">
+                        <p>King Abdulaziz International Airport<br>Jeddah, Saudi Arabia</p>
+                        <a href="tel:+96612654321">+966 12 654 321</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Emergency Contact -->
+<section class="container my-5">
+    <div class="emergency-contact">
+        <h4><i class="fas fa-exclamation-triangle me-2"></i>Emergency Contact</h4>
+        <p>For urgent flight-related issues, cancellations, or emergencies, contact our 24/7 support line.</p>
+        <a href="tel:+2342013301919" class="btn">
+            <i class="fas fa-phone me-2"></i>Emergency: +234 201 330 1919
+        </a>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="lead">Quick answers to common questions</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="faq-item">
+                    <h5>How can I book a flight with Najm Air?</h5>
+                    <p>You can book flights through our website, mobile app, or by contacting our booking office at +234 201 330 1919.</p>
+                </div>
+                <div class="faq-item">
+                    <h5>What documents do I need for international travel?</h5>
+                    <p>Valid passport, visa (if required), and any necessary health certificates. Please check specific country requirements.</p>
+                </div>
+                <div class="faq-item">
+                    <h5>Do you offer group discounts?</h5>
+                    <p>Yes, we offer special rates for groups of 10 or more. Contact our group travel department for customized quotes.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="faq-item">
+                    <h5>What is your baggage policy?</h5>
+                    <p>Economy class: 23kg checked + 7kg carry-on. Business class: 32kg checked + 14kg carry-on. Additional fees may apply for excess baggage.</p>
+                </div>
+                <div class="faq-item">
+                    <h5>How do I change or cancel my flight?</h5>
+                    <p>Changes can be made through our website, app, or by calling our customer service. Cancellation policies vary by fare type.</p>
+                </div>
+                <div class="faq-item">
+                    <h5>Do you have special services for pilgrims?</h5>
+                    <p>Yes, we offer comprehensive Hajj and Umrah packages with dedicated support and spiritual guidance services.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Form validation and submission
+    const contactForm = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const successMessage = document.getElementById('success-message');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (!validateForm()) {
+                return;
+            }
+
+            // Show loading state
+            submitBtn.classList.add('loading');
+            submitBtn.disabled = true;
+
+            // Simulate form submission
+            setTimeout(() => {
+                // In a real application, you would send the data to your server here
+                console.log('Form submitted:', {
+                    firstName: document.getElementById('firstName').value,
+                    lastName: document.getElementById('lastName').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    subject: document.getElementById('subject').value,
+                    message: document.getElementById('message').value,
+                    newsletter: document.getElementById('newsletter').checked
+                });
+
+                // Show success message
+                successMessage.classList.add('show');
+                
+                // Reset form
+                contactForm.reset();
+                contactForm.classList.remove('was-validated');
+                
+                // Reset button state
+                submitBtn.classList.remove('loading');
+                submitBtn.disabled = false;
+
+                // Scroll to success message
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 5000);
+
+            }, 2000);
+        });
+
+        // Real-time validation
+        const inputs = contactForm.querySelectorAll('input, select, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                validateField(this);
+            });
+            
+            input.addEventListener('input', function() {
+                if (this.classList.contains('is-invalid')) {
+                    validateField(this);
+                }
+            });
+        });
+    }
+
+    function validateForm() {
+        let isValid = true;
+        const inputs = contactForm.querySelectorAll('input[required], select[required], textarea[required]');
+        
+        inputs.forEach(input => {
+            if (!validateField(input)) {
+                isValid = false;
+            }
+        });
+
+        contactForm.classList.add('was-validated');
+        return isValid;
+    }
+
+    function validateField(field) {
+        const value = field.value.trim();
+        let isValid = true;
+
+        // Clear previous validation
+        field.classList.remove('is-invalid', 'is-valid');
+
+        // Required field validation
+        if (field.hasAttribute('required') && !value) {
+            field.classList.add('is-invalid');
+            isValid = false;
+        } 
+        // Email validation
+        else if (field.type === 'email' && value) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(value)) {
+                field.classList.add('is-invalid');
+                isValid = false;
+            }
+        }
+        // Phone validation (basic)
+        else if (field.type === 'tel' && value) {
+            const phoneRegex = /^[\+]?[0-9\s\-\(\)]{10,}$/;
+            if (!phoneRegex.test(value)) {
+                field.classList.add('is-invalid');
+                isValid = false;
+            }
+        }
+
+        if (isValid && value) {
+            field.classList.add('is-valid');
+        }
+
+        return isValid;
+    }
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Initialize tooltips
+    const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+    const tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>
+
+<style>
+/* Additional styles for new components */
+.regional-offices {
+    background: var(--surface-color) !important;
+}
+
+.office-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.office-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--lavender);
+    box-shadow: 0 15px 35px var(--shadow-color);
+}
+
+.office-header {
+    margin-bottom: 1.5rem;
+}
+
+.office-header i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.office-header h5 {
+    color: var(--sunset-peach);
+    font-family: nevermind-display-bold, sans-serif;
+}
+
+.office-body p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    font-family: nevermind-display-regular, sans-serif;
+}
+
+.office-body a {
+    color: var(--lavender);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.office-body a:hover {
+    color: var(--hover-color);
+    text-decoration: underline;
+}
+
+.faq-item {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--surface-color);
+    border-radius: 12px;
+    border-left: 4px solid var(--lavender);
+}
+
+.faq-item h5 {
+    color: var(--sunset-peach);
+    font-family: nevermind-display-bold, sans-serif;
+    margin-bottom: 0.75rem;
+}
+
+.faq-item p {
+    color: var(--text-secondary);
+    font-family: nevermind-display-regular, sans-serif;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Form validation styles */
+.was-validated .form-control:valid,
+.was-validated .form-select:valid {
+    border-color: var(--success-color);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%2310B981' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+}
+
+.was-validated .form-control:invalid,
+.was-validated .form-select:invalid {
+    border-color: var(--error-color);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23EF4444'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath d='m5.8 3.6.4.4.4-.4'/%3e%3cpath d='M6 7v1'/%3e%3c/svg%3e");
+}
+
+.invalid-feedback {
+    display: none;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    color: var(--error-color);
+}
+
+.was-validated .form-control:invalid ~ .invalid-feedback,
+.was-validated .form-select:invalid ~ .invalid-feedback {
+    display: block;
+}
+</style>
+{% endblock %}

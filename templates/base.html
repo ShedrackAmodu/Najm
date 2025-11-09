@@ -1,0 +1,241 @@
+{% load static  %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Najm Air Ltd - The Star of the Skies{% endblock %}</title>
+    <link rel="icon" type="image/png" href="{% static 'images/najm.png' %}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="{% static 'css/theme.css' %}" rel="stylesheet">
+    {% block page_css %}{% endblock %}
+
+    <!-- Enhanced SEO Meta Tags -->
+    <meta name="description" content="Najm Air Ltd - The Star of the Skies. Experience affordable luxury air travel across Africa with world-class aviation services, connecting people, cultures, and economies.">
+    <meta name="keywords" content="Najm Air, airline, Nigeria, Africa, aviation, flights, luxury travel, affordable air travel, Star of the Skies, Boeing 777, Boeing 737NG">
+    <meta name="author" content="Najm Air Ltd">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Najm Air Ltd - Illuminating Africa's Skies">
+    <meta property="og:description" content="Experience affordable luxury air travel with Africa's newest star in aviation. Connecting people, cultures, and economies under one bright emblem of excellence.">
+    <meta property="og:image" content="{% static 'images/Najm.jpeg' %}">
+    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Najm Air Ltd">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Najm Air Ltd - The Star of the Skies">
+    <meta name="twitter:description" content="Illuminating Africa's Skies with affordable luxury air travel. Experience world-class aviation services across Africa.">
+    <meta name="twitter:image" content="{% static 'images/Najm.jpeg' %}">
+    <meta name="twitter:site" content="@najmairltd">
+
+    <!-- Structured Data for Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Airline",
+        "name": "Najm Air Ltd",
+        "alternateName": "The Star of the Skies",
+        "url": "{{ request.build_absolute_uri }}",
+        "logo": "{% static 'images/logo.png' %}",
+        "description": "Najm Air is a new-generation African airline redefining air travel through affordable luxury, seamless connectivity, and a passion for excellence.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "05 Justice Clara Ogunbiyi Street",
+            "addressLocality": "Asokoro",
+            "addressRegion": "FCT Abuja",
+            "addressCountry": "Nigeria"
+        },
+        "email": "najmairltd@gmail.com",
+        "sameAs": [
+            "https://www.facebook.com/najmairltd",
+            "https://www.twitter.com/najmairltd",
+            "https://www.instagram.com/najmairltd",
+            "https://www.linkedin.com/company/najmairltd"
+        ]
+    }
+    </script>
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <!-- Accessibility: Skip to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Font Size and Theme Toggle -->
+    <div class="font-size-toggle">
+        <button id="font-increase" aria-label="Increase font size">A+</button>
+        <button id="font-decrease" aria-label="Decrease font size">A-</button>
+        <button id="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Header Section - Two Layer Design -->
+    <header class="header-section">
+        <!-- Upper Layer - Contact Info -->
+        <div class="header-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <div class="contact-info d-flex flex-wrap align-items-center">
+                            <span class="me-4"><i class="fas fa-phone me-1" aria-hidden="true"></i>0201-330-1919</span>
+                            <span class="me-4"><i class="fas fa-envelope me-1" aria-hidden="true"></i>info@najmairlines.com</span>
+                            <a href="#" class="text-decoration-none me-4">FEEDBACK</a>
+                            <a href="#" class="text-decoration-none">CARRIAGE CONDITIONS</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <div class="social-links">
+                            <a href="https://facebook.com/najmairltd" class="text-decoration-none me-2" aria-label="Facebook" title="Follow us on Facebook">
+                                <i class="fab fa-facebook" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://twitter.com/najmairltd" class="text-decoration-none me-2" aria-label="Twitter" title="Follow us on Twitter">
+                                <i class="fab fa-twitter" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://instagram.com/najmairltd" class="text-decoration-none me-2" aria-label="Instagram" title="Follow us on Instagram">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://linkedin.com/company/najmairltd" class="text-decoration-none" aria-label="LinkedIn" title="Follow us on LinkedIn">
+                                <i class="fab fa-linkedin" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lower Layer - Navigation Menu -->
+        <nav class="navbar navbar-expand-lg navbar-light" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand" href="{% url 'home' %}">
+                    <img src="{% static 'images/najm.png' %}" alt="Najm Air Ltd Logo - The Star of the Skies" width="50" height="50">
+                    <span class="visually-hidden">Najm Air Ltd - Home</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}" 
+                               href="{% url 'home' %}">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}" 
+                               href="{% url 'about' %}">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle {% if request.resolver_match.url_name == 'services' or request.resolver_match.url_name == 'fleet' %}active{% endif %}"
+                               href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Our Services
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                                <li><a class="dropdown-item" href="{% url 'services' %}">All Services</a></li>
+                                <li><a class="dropdown-item" href="{% url 'fleet' %}">Our Fleet</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Scheduled Flights</a></li>
+                                <li><a class="dropdown-item" href="#">Private Charter</a></li>
+                                <li><a class="dropdown-item" href="#">Hajj & Umrah</a></li>
+                                <li><a class="dropdown-item" href="#">Cargo Services</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'leadership' %}active{% endif %}" 
+                               href="{% url 'leadership' %}">Leadership</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}" 
+                               href="{% url 'contact' %}">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="navbar-theme-toggle" id="navbar-theme-toggle" aria-label="Toggle theme">
+                                <i class="fas fa-moon" aria-hidden="true"></i>
+                                <span id="theme-text">Dark</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>
+                        <img src="{% static 'images/logo.png' %}" alt="" class="me-2" width="16" height="16" aria-hidden="true">
+                        NAJM AIR LTD
+                    </h5>
+                    <p class="fw-bold text-lavender">The Star of the Skies</p>
+                    <p>Najm Air is a new-generation African airline redefining air travel through affordable luxury, seamless connectivity, and a passion for excellence.</p>
+                    <div class="mt-3">
+                        <img src="{% static 'images/najm.png' %}" alt="Najm Air Ltd" width="80" height="80" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="{% url 'about' %}">About Us</a></li>
+                        <li><a href="{% url 'services' %}">Our Services</a></li>
+                        <li><a href="{% url 'fleet' %}">Our Fleet</a></li>
+                        <li><a href="{% url 'leadership' %}">Leadership</a></li>
+                        <li><a href="{% url 'contact' %}">Contact Us</a></li>
+                        <li><a href="#">Book a Flight</a></li>
+                        <li><a href="#">Flight Status</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Contact Information</h5>
+                    <address class="mb-3">
+                        <p><i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i>
+                            05 Justice Clara Ogunbiyi Street,<br>
+                            Asokoro, FCT Abuja, Nigeria
+                        </p>
+                        <p><i class="fas fa-envelope me-2" aria-hidden="true"></i>najmairltd@gmail.com</p>
+                        <p><i class="fas fa-phone me-2" aria-hidden="true"></i>0201-330-1919</p>
+                    </address>
+                    <div class="social-links mt-3">
+                        <a href="https://facebook.com/najmairltd" title="Facebook" aria-label="Facebook">
+                            <i class="fab fa-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://twitter.com/najmairltd" title="Twitter" aria-label="Twitter">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://instagram.com/najmairltd" title="Instagram" aria-label="Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/najmairltd" title="LinkedIn" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container text-center">
+                <p class="mb-0">&copy; 2025 Najm Air Ltd. All rights reserved. | Illuminating Africa's Skies</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'js/theme.js' %}"></script>
+    {% block page_js %}{% endblock %}
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,774 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Careers - Join the Star of the Skies - Najm Air Ltd{% endblock %}
+
+{% block page_css %}
+<link href="{% static 'css/pages/careers.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block page_js %}
+<script src="{% static 'js/pages/careers.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="banner-wrapper careers-hero">
+    <div class="home-banner">
+        <video autoplay loop muted playsinline aria-label="Background video showcasing Najm Air's aviation excellence">
+            <source src="{% static 'images/Najm.mp4' %}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container">
+            <div class="careers-hero-content">
+                <h1 style="font-family: nevermind-display-bold, sans-serif; color: white;">Join Our Team</h1>
+                <p class="lead" style="font-family: nevermind-display-regular, sans-serif; color: white;">
+                    Be part of Africa's rising star in aviation. Shape the future of air travel with us.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label">Team Members</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="25">0</div>
+                        <div class="stat-label">Nationalities</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="95">0</div>
+                        <div class="stat-label">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Join Najm Section -->
+<section class="why-join-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Your Future Starts Here</span>
+            <h2 class="section-title">Why Join Najm Air?</h2>
+            <p class="section-description">Discover what makes working at Najm Air a truly exceptional experience</p>
+        </div>
+
+        <div class="why-join-grid">
+            <div class="why-card">
+                <div class="why-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h4>Growth Opportunities</h4>
+                <p>As Africa's fastest-growing airline, you'll have unparalleled opportunities to advance your career in a dynamic industry.</p>
+                <ul class="why-points">
+                    <li>Career progression programs</li>
+                    <li>Continuous learning initiatives</li>
+                    <li>International exposure</li>
+                </ul>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h4>Exceptional Culture</h4>
+                <p>Join a team that values diversity, innovation, and genuine African hospitality in everything we do.</p>
+                <ul class="why-points">
+                    <li>Inclusive workplace</li>
+                    <li>Work-life balance</li>
+                    <li>Team collaboration</li>
+                </ul>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>Safety First</h4>
+                <p>Work in an environment where safety is paramount, with world-class standards and cutting-edge technology.</p>
+                <ul class="why-points">
+                    <li>IOSA certification</li>
+                    <li>Advanced training</li>
+                    <li>Modern fleet</li>
+                </ul>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">
+                    <i class="fas fa-globe-africa"></i>
+                </div>
+                <h4>Regional Impact</h4>
+                <p>Contribute to connecting Africa and shaping the future of continental aviation.</p>
+                <ul class="why-points">
+                    <li>Community development</li>
+                    <li>Economic growth</li>
+                    <li>Regional connectivity</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Current Openings Section -->
+<section class="openings-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Current Opportunities</span>
+            <h2 class="section-title">Join Our Growing Team</h2>
+            <p class="section-description">Explore exciting career opportunities across our operations</p>
+        </div>
+
+        <div class="openings-grid">
+            <div class="opening-card">
+                <div class="opening-header">
+                    <div class="opening-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="opening-info">
+                        <h4>Flight Attendant</h4>
+                        <span class="opening-location">Abuja, Nigeria</span>
+                        <span class="opening-type">Full-time</span>
+                    </div>
+                </div>
+                <p class="opening-description">Provide exceptional customer service at 30,000 feet. Join our cabin crew team delivering genuine African hospitality.</p>
+                <div class="opening-requirements">
+                    <strong>Requirements:</strong>
+                    <ul>
+                        <li>Minimum 1 year experience</li>
+                        <li>Excellent communication skills</li>
+                        <li>Customer service orientation</li>
+                    </ul>
+                </div>
+                <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+
+            <div class="opening-card">
+                <div class="opening-header">
+                    <div class="opening-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="opening-info">
+                        <h4>Aircraft Maintenance Engineer</h4>
+                        <span class="opening-location">Lagos, Nigeria</span>
+                        <span class="opening-type">Full-time</span>
+                    </div>
+                </div>
+                <p class="opening-description">Ensure the safety and airworthiness of our fleet. Work with cutting-edge aircraft technology.</p>
+                <div class="opening-requirements">
+                    <strong>Requirements:</strong>
+                    <ul>
+                        <li>EASA/FAA certification</li>
+                        <li>3+ years experience</li>
+                        <li>B1/B2 license preferred</li>
+                    </ul>
+                </div>
+                <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+
+            <div class="opening-card">
+                <div class="opening-header">
+                    <div class="opening-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="opening-info">
+                        <h4>Revenue Management Analyst</h4>
+                        <span class="opening-location">Abuja, Nigeria</span>
+                        <span class="opening-type">Full-time</span>
+                    </div>
+                </div>
+                <p class="opening-description">Optimize pricing and revenue strategies to maximize profitability while ensuring passenger satisfaction.</p>
+                <div class="opening-requirements">
+                    <strong>Requirements:</strong>
+                    <ul>
+                        <li>Bachelor's in Business/Math</li>
+                        <li>Analytics experience</li>
+                        <li>Aviation knowledge preferred</li>
+                    </ul>
+                </div>
+                <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+
+            <div class="opening-card">
+                <div class="opening-header">
+                    <div class="opening-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="opening-info">
+                        <h4>Ground Operations Supervisor</h4>
+                        <span class="opening-location">Kano, Nigeria</span>
+                        <span class="opening-type">Full-time</span>
+                    </div>
+                </div>
+                <p class="opening-description">Lead ground operations teams ensuring smooth airport operations and exceptional passenger experience.</p>
+                <div class="opening-requirements">
+                    <strong>Requirements:</strong>
+                    <ul>
+                        <li>2+ years supervisory experience</li>
+                        <li>Aviation operations background</li>
+                        <li>Leadership skills</li>
+                    </ul>
+                </div>
+                <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+
+            <div class="opening-card">
+                <div class="opening-header">
+                    <div class="opening-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="opening-info">
+                        <h4>Software Developer</h4>
+                        <span class="opening-location">Remote</span>
+                        <span class="opening-type">Full-time</span>
+                    </div>
+                </div>
+                <p class="opening-description">Build innovative digital solutions for our passengers and operations. Join our tech team shaping the future of aviation.</p>
+                <div class="opening-requirements">
+                    <strong>Requirements:</strong>
+                    <ul>
+                        <li>3+ years development experience</li>
+                        <li>Full-stack capabilities</li>
+                        <li>Cloud technologies</li>
+                    </ul>
+                </div>
+                <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+
+            <div class="opening-card">
+                <div class="opening-header">
+                    <div class="opening-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="opening-info">
+                        <h4>Graduate Trainee Program</h4>
+                        <span class="opening-location">Multiple Locations</span>
+                        <span class="opening-type">Full-time</span>
+                    </div>
+                </div>
+                <p class="opening-description">Launch your aviation career with our comprehensive graduate program. Gain experience across multiple departments.</p>
+                <div class="opening-requirements">
+                    <strong>Requirements:</strong>
+                    <ul>
+                        <li>Bachelor's degree</li>
+                        <li>0-2 years experience</li>
+                        <li>Passion for aviation</li>
+                    </ul>
+                </div>
+                <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <p class="mb-4">Don't see a position that matches your skills? We're always looking for talented individuals.</p>
+            <a href="#apply" class="btn btn-outline-primary btn-lg">
+                <i class="fas fa-paper-plane me-2"></i>Submit General Application
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Employee Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Our Team Speaks</span>
+            <h2 class="section-title">Life at Najm Air</h2>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"Working at Najm Air has been an incredible journey. The opportunity to be part of Africa's aviation renaissance while maintaining work-life balance is unmatched."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="{% static 'images/testimonial-1.jpg' %}" alt="Sarah Johnson" class="author-image">
+                    <div class="author-info">
+                        <h5>Sarah Johnson</h5>
+                        <span>Senior Flight Attendant</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"The innovation and growth mindset here is contagious. Every day brings new challenges and opportunities to make a real impact in African aviation."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="{% static 'images/testimonial-2.jpg' %}" alt="Ahmed Hassan" class="author-image">
+                    <div class="author-info">
+                        <h5>Ahmed Hassan</h5>
+                        <span>Aircraft Maintenance Manager</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"Najm Air doesn't just offer a job – it offers a platform to shape the future of aviation in Africa. The support for professional development is exceptional."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="{% static 'images/testimonial-3.jpg' %}" alt="Grace Okafor" class="author-image">
+                    <div class="author-info">
+                        <h5>Grace Okafor</h5>
+                        <span>Revenue Management Specialist</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">What We Offer</span>
+            <h2 class="section-title">Comprehensive Benefits Package</h2>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-category">
+                <h4><i class="fas fa-heartbeat me-2"></i>Health & Wellness</h4>
+                <ul>
+                    <li>Comprehensive health insurance</li>
+                    <li>Dental and vision coverage</li>
+                    <li>Mental health support</li>
+                    <li>Fitness center partnerships</li>
+                </ul>
+            </div>
+
+            <div class="benefit-category">
+                <h4><i class="fas fa-plane me-2"></i>Travel Benefits</h4>
+                <ul>
+                    <li>Staff travel concessions</li>
+                    <li>Family travel discounts</li>
+                    <li>Airport lounge access</li>
+                    <li>Travel insurance</li>
+                </ul>
+            </div>
+
+            <div class="benefit-category">
+                <h4><i class="fas fa-graduation-cap me-2"></i>Professional Development</h4>
+                <ul>
+                    <li>Training and certification programs</li>
+                    <li>Educational assistance</li>
+                    <li>Leadership development</li>
+                    <li>Conference attendance</li>
+                </ul>
+            </div>
+
+            <div class="benefit-category">
+                <h4><i class="fas fa-balance-scale me-2"></i>Work-Life Balance</h4>
+                <ul>
+                    <li>Flexible working arrangements</li>
+                    <li>Generous paid time off</li>
+                    <li>Parental leave</li>
+                    <li>Employee assistance program</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Application Process Section -->
+<section class="process-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">How to Apply</span>
+            <h2 class="section-title">Simple Application Process</h2>
+        </div>
+
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Find Your Role</h4>
+                    <p>Browse our current openings and find the position that matches your skills and aspirations.</p>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Submit Application</h4>
+                    <p>Upload your CV and cover letter through our online portal. Tell us why you're perfect for the role.</p>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Initial Screening</h4>
+                    <p>Our recruitment team reviews your application and conducts initial assessments.</p>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Interview Process</h4>
+                    <p>Multiple interview rounds including technical assessments and leadership meetings.</p>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h4>Welcome Aboard</h4>
+                    <p>Successful candidates receive an offer and begin their journey with Najm Air.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Application Form Section -->
+<section id="apply" class="application-section">
+    <div class="container">
+        <div class="application-form-container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Start Your Journey</span>
+                <h2 class="section-title">Apply Now</h2>
+                <p class="section-description">Ready to join the Star of the Skies? Submit your application today.</p>
+            </div>
+
+            <form class="application-form" action="#" method="post">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="position">Position of Interest *</label>
+                    <select id="position" name="position" required>
+                        <option value="">Select a position</option>
+                        <option value="flight-attendant">Flight Attendant</option>
+                        <option value="maintenance-engineer">Aircraft Maintenance Engineer</option>
+                        <option value="revenue-analyst">Revenue Management Analyst</option>
+                        <option value="ground-operations">Ground Operations Supervisor</option>
+                        <option value="software-developer">Software Developer</option>
+                        <option value="graduate-trainee">Graduate Trainee Program</option>
+                        <option value="general">General Application</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Years of Experience</label>
+                    <select id="experience" name="experience">
+                        <option value="">Select experience level</option>
+                        <option value="0-1">0-1 years</option>
+                        <option value="1-3">1-3 years</option>
+                        <option value="3-5">3-5 years</option>
+                        <option value="5-10">5-10 years</option>
+                        <option value="10+">10+ years</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="coverLetter">Cover Letter</label>
+                    <textarea id="coverLetter" name="coverLetter" rows="4" placeholder="Tell us why you're interested in joining Najm Air..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="resume">Resume/CV *</label>
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                    <small class="form-help">Accepted formats: PDF, DOC, DOCX. Max size: 5MB</small>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="newsletter" checked>
+                        <span class="checkmark"></span>
+                        I agree to receive updates about career opportunities at Najm Air
+                    </label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        <i class="fas fa-paper-plane me-2"></i>Submit Application
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="careers-cta">
+    <div class="container text-center">
+        <h2>Ready to Take Flight?</h2>
+        <p class="lead">Join us in illuminating Africa's skies. Your career journey starts here.</p>
+        <div class="cta-buttons">
+            <a href="#apply" class="btn btn-primary btn-lg">
+                <i class="fas fa-briefcase me-2"></i>Apply Now
+            </a>
+            <a href="{% url 'contact' %}" class="btn btn-outline-light btn-lg">
+                <i class="fas fa-envelope me-2"></i>Contact HR
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Animate statistics counters
+    function animateCounters() {
+        const counters = document.querySelectorAll('.stat-number');
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    if (target > 100) {
+                        counter.textContent = target.toLocaleString();
+                    } else {
+                        counter.textContent = target + '%';
+                    }
+                    clearInterval(timer);
+                } else {
+                    if (target > 100) {
+                        counter.textContent = Math.floor(current).toLocaleString();
+                    } else {
+                        counter.textContent = Math.floor(current) + '%';
+                    }
+                }
+            }, 16);
+        });
+    }
+
+    // Intersection Observer for animations
+    const observerOptions = {
+        threshold: 0.3,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                if (entry.target.classList.contains('hero-stats')) {
+                    animateCounters();
+                }
+                entry.target.classList.add('animate-in');
+            }
+        });
+    }, observerOptions);
+
+    // Observe elements for animation
+    const animateElements = document.querySelectorAll('.why-card, .opening-card, .testimonial-card, .benefit-category, .process-step');
+    animateElements.forEach(el => observer.observe(el));
+
+    // Observe hero stats
+    const heroStats = document.querySelector('.hero-stats');
+    if (heroStats) {
+        observer.observe(heroStats);
+    }
+
+    // Form validation
+    const applicationForm = document.querySelector('.application-form');
+    if (applicationForm) {
+        applicationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Basic validation
+            const requiredFields = applicationForm.querySelectorAll('[required]');
+            let isValid = true;
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    field.classList.add('error');
+                    isValid = false;
+                } else {
+                    field.classList.remove('error');
+                }
+            });
+
+            if (isValid) {
+                // Show success message
+                alert('Thank you for your application! We will review your submission and get back to you soon.');
+                applicationForm.reset();
+            } else {
+                alert('Please fill in all required fields.');
+            }
+        });
+    }
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+});
+</script>
+
+<style>
+/* Additional styles for careers page */
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    font-family: nevermind-display-bold, sans-serif;
+}
+
+.stat-label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: nevermind-display-medium, sans-serif;
+}
+
+/* Animation classes */
+.animate-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form styles */
+.application-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.application-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.application-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.application-form input,
+.application-form select,
+.application-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.application-form input:focus,
+.application-form select:focus,
+.application-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.application-form .error {
+    border-color: #dc3545;
+}
+
+.application-form .form-help {
+    color: #6c757d;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-stats {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1rem;
+    }
+
+    .application-form .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .stat {
+        padding: 1rem;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+}
+</style>
+{% endblock %}

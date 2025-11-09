@@ -1,0 +1,615 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About Us - Najm Air Ltd - The Star of the Skies{% endblock %}
+
+{% block page_css %}
+<link href="{% static 'css/pages/about.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block page_js %}
+<script src="{% static 'js/pages/about.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="banner-wrapper about-hero">
+    <div class="home-banner">
+        <video autoplay loop muted playsinline aria-label="Background video showcasing Najm Air's aviation excellence">
+            <source src="{% static 'images/Najm.mp4' %}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container">
+            <div class="about-hero-content">
+                <h1 style="font-family: nevermind-display-bold, sans-serif; color: white;">Our Story</h1>
+                <p class="lead" style="font-family: nevermind-display-regular, sans-serif; color: white;">
+                    Illuminating Africa's Skies with Affordable Luxury
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="25">0</div>
+                        <div class="stat-label">Destinations</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="100000">0</div>
+                        <div class="stat-label">Happy Passengers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-label">Aircraft Fleet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Company Story Section -->
+<section class="company-story-section">
+    <div class="container">
+        <div class="story-grid">
+            <div class="story-content">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Journey</span>
+                    <h2 class="section-title">The Birth of a Star</h2>
+                </div>
+                
+                <div class="story-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2020</div>
+                        <div class="timeline-content">
+                            <h4>The Vision</h4>
+                            <p>Najm Air was conceived with a bold vision: to redefine African air travel by blending premium service standards with accessible pricing, making luxury air travel available to all.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2021</div>
+                        <div class="timeline-content">
+                            <h4>Foundation & Certification</h4>
+                            <p>Secured operational licenses and international aviation certifications. Assembled a team of industry veterans and aviation experts committed to excellence.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2022</div>
+                        <div class="timeline-content">
+                            <h4>First Flight</h4>
+                            <p>Launched our inaugural flight connecting Abuja to Lagos, marking the beginning of our mission to illuminate Africa's skies with exceptional service.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2023</div>
+                        <div class="timeline-content">
+                            <h4>Regional Expansion</h4>
+                            <p>Expanded our network to include key African destinations and launched specialized Hajj and Umrah services, becoming the preferred choice for spiritual journeys.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content">
+                            <h4>International Recognition</h4>
+                            <p>Awarded "Best New African Airline" and achieved IATA Operational Safety Audit (IOSA) certification, cementing our commitment to safety and excellence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="story-visual">
+                <div class="brand-symbol">
+                    <div class="star-glow">
+                        <img src="{% static 'images/najm.png' %}" alt="Najm Air Logo" class="brand-logo">
+                    </div>
+                    <h3>NAJM</h3>
+                    <p class="brand-tagline">The Star of the Skies</p>
+                    <div class="brand-meaning">
+                        <p>Derived from the Arabic word "Najm" meaning "Star," our name symbolizes hope, direction, and brilliance—guiding every journey with purpose and excellence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission & Vision Section -->
+<section class="mission-vision-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Our Purpose</span>
+            <h2 class="section-title">Mission & Vision</h2>
+        </div>
+        
+        <div class="mv-grid">
+            <div class="mv-card vision-card">
+                <div class="mv-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="mv-content">
+                    <h3>Our Vision</h3>
+                    <p>To become Africa's most trusted and admired airline, the Star of the Skies, delivering world-class service, innovation, and connectivity across the globe.</p>
+                    <ul class="vision-points">
+                        <li><i class="fas fa-star"></i> Global aviation leader</li>
+                        <li><i class="fas fa-star"></i> Innovation hub</li>
+                        <li><i class="fas fa-star"></i> Trusted partner</li>
+                        <li><i class="fas fa-star"></i> Sustainable growth</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mv-card mission-card">
+                <div class="mv-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <div class="mv-content">
+                    <h3>Our Mission</h3>
+                    <p>To provide affordable luxury air travel through consistent service excellence and operational efficiency.</p>
+                    <div class="mission-points">
+                        <div class="mission-point">
+                            <h5>Connect Africa</h5>
+                            <p>Bridge continents with excellence born in Africa, connecting people, cultures, and economies.</p>
+                        </div>
+                        <div class="mission-point">
+                            <h5>Excel in Service</h5>
+                            <p>Deliver genuine African warmth and world-class hospitality on every flight.</p>
+                        </div>
+                        <div class="mission-point">
+                            <h5>Innovate Continuously</h5>
+                            <p>Embrace modern technology to create smarter, smoother journeys for our passengers.</p>
+                        </div>
+                        <div class="mission-point">
+                            <h5>Sustainable Growth</h5>
+                            <p>Build a hub of aviation excellence while maintaining eco-conscious operations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Core Values Section -->
+<section class="values-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Our Foundation</span>
+            <h2 class="section-title">Core Values</h2>
+            <p class="section-description">The principles that guide every decision and action at Najm Air</p>
+        </div>
+        
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h4>Excellence</h4>
+                <p>We strive for perfection in every detail, from take-off to touch-down, ensuring every passenger experiences star-quality service.</p>
+                <div class="value-examples">
+                    <span>Premium Service</span>
+                    <span>Attention to Detail</span>
+                    <span>Continuous Improvement</span>
+                </div>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>Integrity</h4>
+                <p>Transparency, trust, and safety define our operations. We maintain the highest ethical standards in all our dealings.</p>
+                <div class="value-examples">
+                    <span>Safety First</span>
+                    <span>Transparency</span>
+                    <span>Accountability</span>
+                </div>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h4>Innovation</h4>
+                <p>We embrace modern technology to create smarter, smoother journeys, constantly evolving to meet passenger needs.</p>
+                <div class="value-examples">
+                    <span>Digital Solutions</span>
+                    <span>Process Optimization</span>
+                    <span>Creative Thinking</span>
+                </div>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h4>Hospitality</h4>
+                <p>Genuine African warmth is at the heart of our service. We treat every passenger as an honored guest.</p>
+                <div class="value-examples">
+                    <span>Warm Welcome</span>
+                    <span>Personalized Service</span>
+                    <span>Cultural Respect</span>
+                </div>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h4>Sustainability</h4>
+                <p>We are committed to eco-conscious growth and responsible aviation, investing in a sustainable future.</p>
+                <div class="value-examples">
+                    <span>Green Operations</span>
+                    <span>Community Support</span>
+                    <span>Future Planning</span>
+                </div>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <h4>Community</h4>
+                <p>We actively support local talent development and contribute to the growth of African aviation.</p>
+                <div class="value-examples">
+                    <span>Talent Development</span>
+                    <span>Local Partnerships</span>
+                    <span>Social Responsibility</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Leadership Preview Section -->
+<section class="leadership-preview">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Our Team</span>
+            <h2 class="section-title">Visionary Leadership</h2>
+            <p class="section-description">Driven by a team of aviation professionals united by one mission: to place Africa at the forefront of global aviation.</p>
+        </div>
+        
+        <div class="leadership-grid">
+            <div class="leader-card">
+                <div class="leader-image">
+                    <img src="{% static 'images/logo.png' %}" alt="Captain Ahmed Musa - CEO">
+                </div>
+                <div class="leader-info">
+                    <h4>Captain Ahmed Musa</h4>
+                    <p class="leader-title">Chief Executive Officer</p>
+                    <p class="leader-bio">25+ years in aviation, former commercial pilot with extensive experience in airline operations and strategic leadership.</p>
+                </div>
+            </div>
+
+            <div class="leader-card">
+                <div class="leader-image">
+                    <img src="{% static 'images/logo.png' %}" alt="Aisha Bello - COO">
+                </div>
+                <div class="leader-info">
+                    <h4>Aisha Bello</h4>
+                    <p class="leader-title">Chief Operations Officer</p>
+                    <p class="leader-bio">Operations expert with 15 years experience in airline management, focused on efficiency and service excellence.</p>
+                </div>
+            </div>
+
+            <div class="leader-card">
+                <div class="leader-image">
+                    <img src="{% static 'images/logo.png' %}" alt="Dr. Chukwuma Okoro - CFO">
+                </div>
+                <div class="leader-info">
+                    <h4>Dr. Chukwuma Okoro</h4>
+                    <p class="leader-title">Chief Financial Officer</p>
+                    <p class="leader-bio">Financial strategist with expertise in aviation economics and sustainable business growth models.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-5">
+            <a href="{% url 'leadership' %}" class="btn btn-primary btn-lg">
+                <i class="fas fa-users me-2"></i>Meet Our Full Leadership Team
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Sustainability Section -->
+<section class="sustainability-section">
+    <div class="container">
+        <div class="sustainability-grid">
+            <div class="sustainability-content">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Commitment</span>
+                    <h2 class="section-title">Sustainability & Community</h2>
+                </div>
+                
+                <p class="sustainability-intro">
+                    As we rise, we remain grounded in responsibility. Najm Air integrates sustainable practices into every aspect of our operations.
+                </p>
+                
+                <div class="sustainability-initiatives">
+                    <div class="initiative">
+                        <div class="initiative-icon">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <div class="initiative-content">
+                            <h5>Eco-Conscious Operations</h5>
+                            <p>Implementing fuel-efficient flight paths, reducing single-use plastics, and investing in modern, environmentally friendly aircraft.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="initiative">
+                        <div class="initiative-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="initiative-content">
+                            <h5>Talent Development</h5>
+                            <p>Active support for local talent development, empowering the next generation of African aviators, engineers, and aviation professionals.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="initiative">
+                        <div class="initiative-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <div class="initiative-content">
+                            <h5>Community Engagement</h5>
+                            <p>Partnerships with local communities and charitable organizations to support education and economic development across Africa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sustainability-visual">
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <div class="impact-number" data-count="30">0</div>
+                        <div class="impact-label">% Fuel Efficiency Improvement</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-number" data-count="50">0</div>
+                        <div class="impact-label">Local Hires Supported</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-number" data-count="1000">0</div>
+                        <div class="impact-label">Trees Planted</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Future Plans Section -->
+<section class="future-plans-section">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Looking Ahead</span>
+            <h2 class="section-title">Our Future Vision</h2>
+        </div>
+        
+        <div class="future-grid">
+            <div class="future-card">
+                <div class="future-icon">
+                    <i class="fas fa-globe-africa"></i>
+                </div>
+                <h4>Global Expansion</h4>
+                <p>Strategic expansion into new international markets across Europe, Asia, and the Americas, connecting Africa to the world.</p>
+                <ul class="future-timeline">
+                    <li>2025: European routes launch</li>
+                    <li>2026: Asian market entry</li>
+                    <li>2027: Transatlantic flights</li>
+                </ul>
+            </div>
+            
+            <div class="future-card">
+                <div class="future-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h4>MRO Facility</h4>
+                <p>Establishment of an in-house Maintenance, Repair, and Overhaul facility to serve Najm Air and partner airlines across West Africa.</p>
+                <ul class="future-timeline">
+                    <li>2024: Facility planning</li>
+                    <li>2025: Construction begins</li>
+                    <li>2026: Operational launch</li>
+                </ul>
+            </div>
+            
+            <div class="future-card">
+                <div class="future-icon">
+                    <i class="fas fa-plane"></i>
+                </div>
+                <h4>Fleet Modernization</h4>
+                <p>Continuous investment in the latest aircraft technology for improved efficiency, comfort, and environmental performance.</p>
+                <ul class="future-timeline">
+                    <li>2024: Boeing 787 Dreamliner</li>
+                    <li>2025: Airbus A350 introduction</li>
+                    <li>2026: Sustainable aviation fuel</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="about-cta">
+    <div class="container text-center">
+        <h2>Ready to Experience the Star of the Skies?</h2>
+        <p class="lead">Join us in illuminating Africa's skies with affordable luxury and genuine hospitality.</p>
+        <div class="cta-buttons">
+            <a href="{% url 'contact' %}" class="btn btn-primary btn-lg">
+                <i class="fas fa-plane me-2"></i>Book Your Flight
+            </a>
+            <a href="{% url 'careers' %}" class="btn btn-outline-light btn-lg">
+                <i class="fas fa-briefcase me-2"></i>Join Our Team
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Animate statistics counters
+    function animateCounters() {
+        const counters = document.querySelectorAll('.stat-number, .impact-number');
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    counter.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    counter.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        });
+    }
+
+    // Intersection Observer for animations
+    const observerOptions = {
+        threshold: 0.3,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                if (entry.target.classList.contains('hero-stats')) {
+                    animateCounters();
+                }
+                entry.target.classList.add('animate-in');
+            }
+        });
+    }, observerOptions);
+
+    // Observe elements for animation
+    const animateElements = document.querySelectorAll('.value-card, .future-card, .leader-card, .timeline-item');
+    animateElements.forEach(el => observer.observe(el));
+
+    // Observe hero stats
+    const heroStats = document.querySelector('.hero-stats');
+    if (heroStats) {
+        observer.observe(heroStats);
+    }
+
+    // Timeline animation
+    const timelineItems = document.querySelectorAll('.timeline-item');
+    timelineItems.forEach((item, index) => {
+        item.style.animationDelay = `${index * 0.2}s`;
+    });
+
+    // Value cards hover effect
+    const valueCards = document.querySelectorAll('.value-card');
+    valueCards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-10px)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0)';
+        });
+    });
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+});
+</script>
+
+<style>
+/* Additional styles for about page */
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    font-family: nevermind-display-bold, sans-serif;
+}
+
+.stat-label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: nevermind-display-medium, sans-serif;
+}
+
+/* Animation classes */
+.animate-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .stat {
+        padding: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+{% endblock %}

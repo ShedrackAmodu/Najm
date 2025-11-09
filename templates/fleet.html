@@ -1,0 +1,358 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Fleet - Najm Air Ltd{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="banner-wrapper">
+    <div class="home-banner">
+        <video autoplay loop muted playsinline>
+            <source src="{% static 'images/Najm.mp4' %}" type="video/mp4">
+        </video>
+        <div class="container">
+            <h1 style="font-family: nevermind-display-bold, sans-serif; font-size: 8.5rem; color: white;" class="text-center">Our Fleet</h1>
+            <p class="mb-4" style="font-family: nevermind-display-medium, sans-serif; font-size: 2rem; color: white;">Illuminating Africa's Skies</p>
+            <p class="lead mb-4" style="font-family: nevermind-display-regular, sans-serif; font-size: 1.6rem; color: white;">
+                Najm Air operates a modern and versatile fleet designed for comfort, efficiency, and reliability. Our aircraft range from the Boeing 777 for long-haul luxury to the Boeing 737NG for regional and domestic excellence, ensuring optimal service across diverse route networks.
+
+                Future expansion plans include the introduction of cargo aircraft and the establishment of an in-house Maintenance, Repair, and Overhaul (MRO) facility, reinforcing Najm Air’s commitment to self-sufficiency and regional aviation development.
+.
+            </p>
+
+            <div class="mt-4">
+                <a href="#fleet-overview" class="btn" style="font-family: nevermind-display-medium, sans-serif; background-color: #837FFB; color: #FFFFFF;">View Our Fleet</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Fleet Overview -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="section-title">Najm Air Fleet</h2>
+        <p class="text-center lead mb-5">
+            Our modern and versatile fleet combines long-haul luxury with regional excellence,
+            ensuring optimal service across diverse route networks.
+        </p>
+
+        <!-- Boeing 777 -->
+        <div class="row align-items-center mb-5 g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-lg">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="{% static 'images/Boeing 737NG.jpeg' %}" alt="Boeing 777" class="me-3" style="width: 3rem; height: auto;">
+                            <div>
+                                <h3 class="card-title text-primary mb-1">Boeing 777</h3>
+                                <h5 class="text-muted">Long-Haul Luxury</h5>
+                            </div>
+                        </div>
+                        <p class="card-text lead mb-3">
+                            Our flagship aircraft for international and long-haul routes, offering premium comfort
+                            and world-class service standards.
+                        </p>
+
+                        <h6 class="text-primary mb-2"><img src="{% static 'images/logo.png' %}" alt="logo" class="me-2" style="width: 16px; height: 16px;">Key Features:</h6>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-primary me-2"></i>Advanced fuel efficiency</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Superior passenger comfort</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>State-of-the-art entertainment systems</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Enhanced safety features</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Quiet cabin environment</li>
+                        </ul>
+
+                        <h6 class="text-primary mb-2"><i class="fas fa-route me-2"></i>Perfect For:</h6>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-plane-departure text-primary me-2"></i>Transatlantic routes</li>
+                            <li><i class="fas fa-plane-departure text-primary me-2"></i>Middle East connections</li>
+                            <li><i class="fas fa-plane-departure text-primary me-2"></i>Premium long-haul travel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="text-center">
+                    <img src="{% static 'images/Boeing 737NG.jpeg' %}" alt="Boeing 777" style="width: 12rem; height: auto;">
+                    <div class="mt-3">
+                        <h4 class="text-primary">Boeing 777</h4>
+                        <p class="text-muted">The Star of Long-Haul Aviation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Boeing 737NG -->
+        <div class="row align-items-center mb-5 g-4">
+            <div class="col-lg-6 order-lg-2">
+                <div class="card h-100 border-0 shadow-lg">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="{% static 'images/Boeing 737NG.jpeg' %}" alt="Boeing 737NG" class="me-3" style="width: 3rem; height: auto;">
+                            <div>
+                                <h3 class="card-title text-primary mb-1">Boeing 737NG</h3>
+                                <h5 class="text-muted">Regional Excellence</h5>
+                            </div>
+                        </div>
+                        <p class="card-text lead mb-3">
+                            Reliable and efficient aircraft perfect for domestic and regional routes,
+                            combining comfort with operational excellence.
+                        </p>
+
+                        <h6 class="text-primary mb-2"><img src="{% static 'images/logo.png' %}" alt="logo" class="me-2" style="width: 16px; height: 16px;">Key Features:</h6>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-primary me-2"></i>Excellent short-field performance</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Superior fuel efficiency</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Modern passenger amenities</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Reliable operations</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Cost-effective service</li>
+                        </ul>
+
+                        <h6 class="text-primary mb-2"><i class="fas fa-route me-2"></i>Perfect For:</h6>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-plane-departure text-primary me-2"></i>Domestic Nigerian routes</li>
+                            <li><i class="fas fa-plane-departure text-primary me-2"></i>Regional African connections</li>
+                            <li><i class="fas fa-plane-departure text-primary me-2"></i>Short to medium-haul travel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+                <div class="text-center">
+                    <img src="{% static 'images/Boeing 737NG.jpeg' %}" alt="Boeing 737NG" style="width: 12rem; height: auto;">
+                    <div class="mt-3">
+                        <h4 class="text-primary">Boeing 737NG</h4>
+                        <p class="text-muted">Regional Aviation Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Fleet Specifications -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="section-title">Technical Specifications</h2>
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h4 class="mb-0">Boeing 777 Specifications</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center">
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-users text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Capacity</h5>
+                                    <p class="mb-0">300-400 passengers</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-route text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Range</h5>
+                                    <p class="mb-0">9,700 km</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-tachometer-alt text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Speed</h5>
+                                    <p class="mb-0">905 km/h</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-cogs text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Engines</h5>
+                                    <p class="mb-0">2 Turbofans</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h4 class="mb-0">Boeing 737NG Specifications</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center">
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-users text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Capacity</h5>
+                                    <p class="mb-0">110-215 passengers</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-route text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Range</h5>
+                                    <p class="mb-0">5,200 km</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-tachometer-alt text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Speed</h5>
+                                    <p class="mb-0">828 km/h</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3">
+                                    <i class="fas fa-cogs text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="text-primary">Engines</h5>
+                                    <p class="mb-0">2 Turbofans</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Fleet Advantages -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="section-title">Why Our Fleet Matters</h2>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-shield-alt text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Safety First</h5>
+                        <p class="card-text">
+                            Modern aircraft equipped with the latest safety technologies and redundant systems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-gas-pump text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Fuel Efficiency</h5>
+                        <p class="card-text">
+                            Advanced aerodynamics and engine technology for reduced fuel consumption and emissions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-couch text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Passenger Comfort</h5>
+                        <p class="card-text">
+                            Spacious cabins, modern seating, and advanced entertainment systems for enjoyable journeys.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-tools text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Reliability</h5>
+                        <p class="card-text">
+                            Proven aircraft designs with excellent maintenance records and operational dependability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-globe text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Global Standards</h5>
+                        <p class="card-text">
+                            Aircraft certified to international aviation standards with worldwide operational approval.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-leaf text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Eco-Friendly</h5>
+                        <p class="card-text">
+                            Modern engines and design features that minimize environmental impact and carbon footprint.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Future Fleet -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="section-title">Future Fleet Expansion</h2>
+        <p class="lead mb-4">
+            Najm Air is committed to continuous fleet modernization and expansion
+        </p>
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-box-open text-primary mb-3" style="font-size: 4rem;"></i>
+                        <h4 class="card-title text-primary">Cargo Aircraft</h4>
+                        <p class="card-text">
+                            Introduction of dedicated cargo aircraft to enhance our air freight capabilities.
+                        </p>
+                        <span class="badge bg-secondary mt-2">In Development</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-plus-circle text-primary mb-3" style="font-size: 4rem;"></i>
+                        <h4 class="card-title text-primary">Fleet Growth</h4>
+                        <p class="card-text">
+                            Additional passenger aircraft to meet growing demand and expand route networks.
+                        </p>
+                        <span class="badge bg-secondary mt-2">Planned</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-microchip text-primary mb-3" style="font-size: 4rem;"></i>
+                        <h4 class="card-title text-primary">Next-Gen Technology</h4>
+                        <p class="card-text">
+                            Integration of advanced avionics and digital systems for enhanced operational efficiency.
+                        </p>
+                        <span class="badge bg-secondary mt-2">Ongoing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5" style="background: linear-gradient(135deg, #837FFB 0%, #21034F 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="mb-4">Experience Najm Air Fleet Excellence</h2>
+        <p class="lead mb-4">
+            Book your flight today and discover why our modern fleet sets the standard for African aviation.
+        </p>
+        <a href="{% url 'services' %}" class="btn btn-light btn-lg me-3">
+            <i class="fas fa-concierge-bell me-2"></i>Our Services
+        </a>
+        <a href="{% url 'contact' %}" class="btn btn-outline-light btn-lg">
+            <i class="fas fa-envelope me-2"></i>Contact Us
+        </a>
+    </div>
+</section>
+{% endblock %}

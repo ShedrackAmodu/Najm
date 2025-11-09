@@ -1,0 +1,298 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Services - Najm Air Ltd{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="banner-wrapper">
+    <div class="home-banner">
+        <video autoplay loop muted playsinline>
+            <source src="{% static 'images/Najm.mp4' %}" type="video/mp4">
+        </video>
+        <div class="container">
+            <h1 style="font-family: nevermind-display-bold, sans-serif; font-size: 8.5rem; color: white;" class="text-center">Our Services</h1>
+            <p class="mb-4" style="font-family: nevermind-display-medium, sans-serif; font-size: 2rem; color: white;">Illuminating Africa's Skies</p>
+            <p class="lead mb-4" style="font-family: nevermind-display-regular, sans-serif; font-size: 1.6rem; color: white;">
+                Scheduled Passenger Flights, Private Charter Services, Cargo Operations, Hajj & Umrah Operations.
+                Comprehensive aviation solutions tailored to your needs.
+            </p>
+
+            <div class="mt-4">
+                <a href="#services-overview" class="btn" style="font-family: nevermind-display-medium, sans-serif; background-color: #837FFB; color: #FFFFFF;">Explore Services</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Overview -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="section-title">Complete Aviation Solutions</h2>
+        <p class="text-center lead mb-5">
+            Najm Air offers a comprehensive range of aviation services designed to meet diverse transportation needs
+            across Africa and beyond.
+        </p>
+
+        <!-- Scheduled Passenger Flights -->
+        <div class="row align-items-center mb-5 g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-plane text-primary me-3" style="font-size: 3rem;"></i>
+                            <div>
+                                <h3 class="card-title text-primary mb-1">Scheduled Passenger Flights</h3>
+                                <p class="text-muted mb-0">Regular commercial routes</p>
+                            </div>
+                        </div>
+                        <p class="card-text">
+                            Experience reliable and comfortable air travel with our scheduled passenger services.
+                            We connect major African cities with world-class service standards.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-primary me-2"></i>Domestic routes across Nigeria</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Regional African connections</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>International expansion routes</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Premium comfort and service</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="text-center">
+                    <i class="fas fa-route text-primary" style="font-size: 8rem; opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Private Charter Services -->
+        <div class="row align-items-center mb-5 g-4">
+            <div class="col-lg-6 order-lg-2">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-building text-primary me-3" style="font-size: 3rem;"></i>
+                            <div>
+                                <h3 class="card-title text-primary mb-1">Private Charter Services</h3>
+                                <p class="text-muted mb-0">Tailored luxury transportation</p>
+                            </div>
+                        </div>
+                        <p class="card-text">
+                            Exclusive charter services for discerning clients who demand privacy, flexibility,
+                            and personalized attention.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-primary me-2"></i>Executive and VIP transportation</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Group charter solutions</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Government and official delegations</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Customized routing and scheduling</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+                <div class="text-center">
+                    <i class="fas fa-crown text-primary" style="font-size: 8rem; opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cargo Operations -->
+        <div class="row align-items-center mb-5 g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-box text-primary me-3" style="font-size: 3rem;"></i>
+                            <div>
+                                <h3 class="card-title text-primary mb-1">Cargo Operations</h3>
+                                <p class="text-muted mb-0">Reliable air freight solutions</p>
+                            </div>
+                        </div>
+                        <p class="card-text">
+                            Efficient and secure cargo transportation services ensuring your goods reach their
+                            destination safely and on time.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-primary me-2"></i>Express cargo delivery</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Temperature-controlled shipments</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Dangerous goods handling</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Real-time cargo tracking</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="text-center">
+                    <i class="fas fa-truck text-primary" style="font-size: 8rem; opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hajj & Umrah Operations -->
+        <div class="row align-items-center mb-5 g-4">
+            <div class="col-lg-6 order-lg-2">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-kaaba text-primary me-3" style="font-size: 3rem;"></i>
+                            <div>
+                                <h3 class="card-title text-primary mb-1">Hajj & Umrah Operations</h3>
+                                <p class="text-muted mb-0">Sacred journey services</p>
+                            </div>
+                        </div>
+                        <p class="card-text">
+                            Specialized services for pilgrims undertaking the sacred journeys of Hajj and Umrah,
+                            ensuring dignity, comfort, and spiritual fulfillment.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-primary me-2"></i>Dedicated pilgrimage flights</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Spiritual care services</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>Group coordination</li>
+                            <li><i class="fas fa-check text-primary me-2"></i>24/7 pilgrim support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+                <div class="text-center">
+                    <i class="fas fa-moon text-primary" style="font-size: 8rem; opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Future Services -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="section-title">Future Services</h2>
+        <p class="text-center lead mb-5">
+            Expanding our horizons to provide even more comprehensive aviation solutions
+        </p>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-tools text-primary mb-3" style="font-size: 4rem;"></i>
+                        <h4 class="card-title text-primary">MRO Division</h4>
+                        <p class="card-text">
+                            Advanced Maintenance, Repair, and Overhaul facilities for Najm Air and partner airlines.
+                        </p>
+                        <div class="mt-3">
+                            <span class="badge bg-secondary">Coming Soon</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-rocket text-primary mb-3" style="font-size: 4rem;"></i>
+                        <h4 class="card-title text-primary">Fleet Expansion</h4>
+                        <p class="card-text">
+                            Introduction of dedicated cargo aircraft and additional passenger planes for enhanced capacity.
+                        </p>
+                        <div class="mt-3">
+                            <span class="badge bg-secondary">In Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="section-title">Why Choose Najm Air Services?</h2>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-shield-alt text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Safety First</h5>
+                        <p class="card-text">
+                            Uncompromising commitment to safety standards and operational excellence.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-clock text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Reliability</h5>
+                        <p class="card-text">
+                            Consistent on-time performance and dependable service delivery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-hand-holding-heart text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Personalized Care</h5>
+                        <p class="card-text">
+                            Genuine African hospitality and attention to individual needs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-globe text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Global Standards</h5>
+                        <p class="card-text">
+                            World-class service quality with African warmth and authenticity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="fas fa-leaf text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title text-primary">Sustainability</h5>
+                        <p class="card-text">
+                            Eco-conscious operations and responsible aviation practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <img src="{% static 'images/logo.png' %}" alt="logo" class="mb-3" style="width: 3rem; height: 3rem;">
+                        <h5 class="card-title text-primary">Innovation</h5>
+                        <p class="card-text">
+                            Modern technology and smart solutions for enhanced travel experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5" style="background: linear-gradient(135deg, #837FFB 0%, #21034F 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="mb-4">Ready to Experience Najm Air Excellence?</h2>
+        <p class="lead mb-4">
+            Contact our team today to discuss your aviation needs and discover how we can serve you.
+        </p>
+        <a href="{% url 'contact' %}" class="btn btn-light btn-lg me-3">
+            <i class="fas fa-envelope me-2"></i>Contact Us Today
+        </a>
+        <a href="{% url 'fleet' %}" class="btn btn-outline-light btn-lg">
+            <i class="fas fa-plane me-2"></i>View Our Fleet
+        </a>
+    </div>
+</section>
+{% endblock %}

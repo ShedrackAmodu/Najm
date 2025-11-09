@@ -1,0 +1,557 @@
+{% extends 'base.html' %}
+{% load static  %}
+
+{% block title %}Home - Najm Air Ltd - The Star of the Skies{% endblock %}
+
+{% block page_css %}
+<link href="{% static 'css/pages/index.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block page_js %}
+<script src="{% static 'js/pages/index.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="banner-wrapper" aria-label="Hero section">
+    <div class="home-banner">
+        <video autoplay loop muted playsinline poster="{% static 'images/Najm.jpeg' %}" aria-label="Background video showcasing Najm Air aviation excellence">
+            <source src="{% static 'images/Najm.mp4' %}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container">
+            <div class="hero-content">
+                <h1 style="font-family: nevermind-display-bold, sans-serif; font-size: 8.5rem; color: white;" class="text-center">
+                    Illuminating Africa's Skies
+                </h1>
+                <p class="mb-4" style="font-family: nevermind-display-medium, sans-serif; font-size: 2rem; color: white;">
+                    The Star of the Skies
+                </p>
+                <p class="lead mb-4" style="font-family: nevermind-display-regular, sans-serif; font-size: 1.6rem; color: white;">
+                    Discover seamless connectivity and genuine African warmth with NAJM AIR LTD,<br>
+                    your gateway to premium African aviation.
+                </p>
+
+                <!-- Enhanced Booking Widget -->
+                <div class="booking-widget bg-white p-4 rounded shadow-lg mb-4" style="max-width: 600px; margin: 0 auto;">
+                    <h3 class="text-dark mb-3" style="font-size: 1.5rem; font-family: nevermind-display-medium, sans-serif;">
+                        <i class="fas fa-plane me-2 text-primary"></i>Book Your Journey
+                    </h3>
+                    <form class="row g-3" id="booking-form">
+                        <div class="col-md-6">
+                            <label for="from" class="form-label text-dark" style="font-family: nevermind-display-regular, sans-serif;">
+                                <i class="fas fa-plane-departure me-1 text-primary"></i>From
+                            </label>
+                            <select class="form-select" id="from" required>
+                                <option value="" selected disabled>Select departure</option>
+                                <option value="ABV">Abuja (ABV)</option>
+                                <option value="JED">Jedda (JED)</option>
+                                <option value="KAN">Kano (KAN)</option>
+                                <option value="LOS">Lagos (LOS)</option>
+                                <option value="MED">Medina (MED)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="to" class="form-label text-dark" style="font-family: nevermind-display-regular, sans-serif;">
+                                <i class="fas fa-plane-arrival me-1 text-primary"></i>To
+                            </label>
+                            <select class="form-select" id="to" required>
+                                <option value="" selected disabled>Select destination</option>
+                                <option value="JED">Jedda (JED)</option>
+                                <option value="KAN">Kano (KAN)</option>
+                                <option value="LOS">Lagos (LOS)</option>
+                                <option value="MED">Medina (MED)</option>
+                                <option value="ABV">Abuja (ABV)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="departure" class="form-label text-dark" style="font-family: nevermind-display-regular, sans-serif;">
+                                <i class="fas fa-calendar-alt me-1 text-primary"></i>Departure
+                            </label>
+                            <input type="date" class="form-control" id="departure" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="return" class="form-label text-dark" style="font-family: nevermind-display-regular, sans-serif;">
+                                <i class="fas fa-calendar-check me-1 text-primary"></i>Return (Optional)
+                            </label>
+                            <input type="date" class="form-control" id="return">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="passengers" class="form-label text-dark" style="font-family: nevermind-display-regular, sans-serif;">
+                                <i class="fas fa-users me-1 text-primary"></i>Passengers
+                            </label>
+                            <select class="form-select" id="passengers">
+                                <option value="1">1 Passenger</option>
+                                <option value="2" selected>2 Passengers</option>
+                                <option value="3">3 Passengers</option>
+                                <option value="4">4 Passengers</option>
+                                <option value="5">5+ Passengers</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="class" class="form-label text-dark" style="font-family: nevermind-display-regular, sans-serif;">
+                                <i class="fas fa-couch me-1 text-primary"></i>Class
+                            </label>
+                            <select class="form-select" id="class">
+                                <option value="economy">Economy</option>
+                                <option value="premium">Premium Economy</option>
+                                <option value="business">Business Class</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary w-100 py-3" style="font-family: nevermind-display-medium, sans-serif;">
+                                <i class="fas fa-search me-2"></i>Search Flights
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="hero-actions mt-4">
+                    <a href="#destinations" class="btn btn-hero-primary me-3" style="font-family: nevermind-display-medium, sans-serif;">
+                        <i class="fas fa-map-marked-alt me-2"></i>Explore Destinations
+                    </a>
+                    <a href="#services" class="btn btn-hero-secondary" style="font-family: nevermind-display-medium, sans-serif;">
+                        <i class="fas fa-info-circle me-2"></i>Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Stats Section -->
+<section class="py-5 bg-light" aria-label="Company statistics">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-card">
+                    <i class="fas fa-plane-departure text-primary mb-3" style="font-size: 3rem;"></i>
+                    <h3 class="stat-number" data-count="50">0</h3>
+                    <p class="stat-label">Daily Flights</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-card">
+                    <i class="fas fa-globe-africa text-primary mb-3" style="font-size: 3rem;"></i>
+                    <h3 class="stat-number" data-count="25">0</h3>
+                    <p class="stat-label">Destinations</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-card">
+                    <i class="fas fa-users text-primary mb-3" style="font-size: 3rem;"></i>
+                    <h3 class="stat-number" data-count="100000">0</h3>
+                    <p class="stat-label">Happy Passengers</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-card">
+                    <i class="fas fa-award text-primary mb-3" style="font-size: 3rem;"></i>
+                    <h3 class="stat-number" data-count="5">0</h3>
+                    <p class="stat-label">Years of Excellence</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Destinations Section -->
+<section id="destinations" class="py-5 bg-white" aria-label="Our destinations">
+    <div class="container">
+        <h2 class="section-title" style="font-family: nevermind-display-bold, sans-serif;">Our Destinations</h2>
+        <p class="text-center lead mb-5" style="font-family: nevermind-display-regular, sans-serif;">
+            Explore the heart of Africa and beyond with our extensive network
+        </p>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card-wrapper lagos">
+                    <div class="card-content">
+                        <h4 style="font-family: nevermind-display-bold, sans-serif;">Lagos</h4>
+                        <p style="font-family: nevermind-display-regular, sans-serif;">Nigeria's economic hub and vibrant coastal city</p>
+                        <div class="destination-meta">
+                            <span class="flight-info"><i class="fas fa-clock me-1"></i> Daily Flights</span>
+                            <span class="flight-info"><i class="fas fa-plane me-1"></i> From all hubs</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary mt-3">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card-wrapper abuja">
+                    <div class="card-content">
+                        <h4 style="font-family: nevermind-display-bold, sans-serif;">Abuja</h4>
+                        <p style="font-family: nevermind-display-regular, sans-serif;">Nigeria's capital city, modern and welcoming</p>
+                        <div class="destination-meta">
+                            <span class="flight-info"><i class="fas fa-clock me-1"></i> Multiple Daily</span>
+                            <span class="flight-info"><i class="fas fa-plane me-1"></i> Hub City</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary mt-3">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card-wrapper kano">
+                    <div class="card-content">
+                        <h4 style="font-family: nevermind-display-bold, sans-serif;">Kano</h4>
+                        <p style="font-family: nevermind-display-regular, sans-serif;">Northern Nigeria's ancient city and commercial center</p>
+                        <div class="destination-meta">
+                            <span class="flight-info"><i class="fas fa-clock me-1"></i> Daily Flights</span>
+                            <span class="flight-info"><i class="fas fa-plane me-1"></i> Direct routes</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary mt-3">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card-wrapper jeddah">
+                    <div class="card-content">
+                        <h4 style="font-family: nevermind-display-bold, sans-serif;">Jeddah</h4>
+                        <p style="font-family: nevermind-display-regular, sans-serif;">Saudi Arabia's western coastal city and gateway to Mecca</p>
+                        <div class="destination-meta">
+                            <span class="flight-info"><i class="fas fa-clock me-1"></i> Weekly Flights</span>
+                            <span class="flight-info"><i class="fas fa-star me-1"></i> Pilgrimage Special</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary mt-3">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card-wrapper medina">
+                    <div class="card-content">
+                        <h4 style="font-family: nevermind-display-bold, sans-serif;">Medina</h4>
+                        <p style="font-family: nevermind-display-regular, sans-serif;">Saudi Arabia's second holiest city and pilgrimage site</p>
+                        <div class="destination-meta">
+                            <span class="flight-info"><i class="fas fa-clock me-1"></i> Weekly Flights</span>
+                            <span class="flight-info"><i class="fas fa-star me-1"></i> Spiritual Journey</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary mt-3">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card-wrapper coming-soon">
+                    <div class="card-content">
+                        <h4 style="font-family: nevermind-display-bold, sans-serif;">Coming Soon</h4>
+                        <p style="font-family: nevermind-display-regular, sans-serif;">New destinations across Africa and Europe</p>
+                        <div class="destination-meta">
+                            <span class="flight-info"><i class="fas fa-map me-1"></i> Expanding Network</span>
+                            <span class="flight-info"><i class="fas fa-globe me-1"></i> Global Reach</span>
+                        </div>
+                        <a href="#" class="btn btn-outline mt-3">Notify Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Fleet Section -->
+<section id="fleet" class="py-5 bg-white" aria-label="Our fleet">
+    <div class="container">
+        <h2 class="section-title">Our Modern Fleet</h2>
+        <p class="text-center lead mb-5">Experience luxury and reliability with our state-of-the-art aircraft</p>
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-lg fleet-card">
+                    <div class="card-body text-center p-5">
+                        <img src="{% static 'images/Boeing 777.jpeg' %}" alt="Boeing 777 Aircraft" class="img-fluid mb-4" style="max-height: 200px; object-fit: cover; border-radius: 8px;">
+                        <h4 class="card-title">Boeing 777</h4>
+                        <p class="card-text text-muted mb-4">Long-haul luxury for international routes</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Premium seating with extra legroom</li>
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Advanced in-flight entertainment</li>
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Gourmet dining experience</li>
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Wi-Fi connectivity</li>
+                        </ul>
+                        <div class="fleet-specs">
+                            <span class="badge bg-primary me-2">Range: 13,000 km</span>
+                            <span class="badge bg-primary me-2">Capacity: 350</span>
+                            <span class="badge bg-primary">Speed: 905 km/h</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-lg fleet-card">
+                    <div class="card-body text-center p-5">
+                        <img src="{% static 'images/Boeing 737NG.jpeg' %}" alt="Boeing 737NG Aircraft" class="img-fluid mb-4" style="max-height: 200px; object-fit: cover; border-radius: 8px;">
+                        <h4 class="card-title">Boeing 737NG</h4>
+                        <p class="card-text text-muted mb-4">Regional excellence for domestic and short-haul flights</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Superior fuel efficiency</li>
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Comfortable cabin design</li>
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Reliable performance</li>
+                            <li class="mb-2"><i class="fas fa-star text-warning me-2"></i> Quick turnaround</li>
+                        </ul>
+                        <div class="fleet-specs">
+                            <span class="badge bg-primary me-2">Range: 5,000 km</span>
+                            <span class="badge bg-primary me-2">Capacity: 180</span>
+                            <span class="badge bg-primary">Speed: 840 km/h</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-5" style="background: var(--secondary-bg);" aria-label="Our services">
+    <div class="container">
+        <h2 class="section-title">Our Comprehensive Services</h2>
+        <p class="text-center lead mb-5">Tailored aviation solutions for all your travel needs</p>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg service-card">
+                    <div class="card-body p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-plane text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h5 class="card-title">Scheduled Flights</h5>
+                        <p class="card-text">Reliable domestic and regional air travel connecting Africa's key destinations with affordable luxury.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg service-card">
+                    <div class="card-body p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-building text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h5 class="card-title">Private Charter</h5>
+                        <p class="card-text">Luxury charter services for executives, groups, and special occasions with personalized attention.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg service-card">
+                    <div class="card-body p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-kaaba text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h5 class="card-title">Hajj & Umrah</h5>
+                        <p class="card-text">Dignified and comfortable pilgrimage services with expert guidance and spiritual support.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg service-card">
+                    <div class="card-body p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-box text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h5 class="card-title">Cargo Services</h5>
+                        <p class="card-text">Reliable air freight and logistics solutions for your business needs with secure handling.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Safety Standards Section -->
+<section class="py-5" style="background: var(--primary-bg);" aria-label="Safety standards">
+    <div class="container">
+        <h2 class="section-title">Uncompromising Safety Standards</h2>
+        <p class="text-center lead mb-5">Your safety is our highest priority with world-class aviation standards</p>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg safety-card">
+                    <div class="card-body p-4">
+                        <i class="fas fa-shield-alt text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title">International Standards</h5>
+                        <p class="card-text">Certified to the highest international aviation safety standards (IOSA, IATA, ICAO).</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg safety-card">
+                    <div class="card-body p-4">
+                        <i class="fas fa-user-check text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title">Expert Crew</h5>
+                        <p class="card-text">Highly trained pilots and cabin crew with thousands of flight hours and continuous training.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 text-center border-0 shadow-lg safety-card">
+                    <div class="card-body p-4">
+                        <i class="fas fa-tools text-primary mb-3" style="font-size: 3rem;"></i>
+                        <h5 class="card-title">Maintenance Excellence</h5>
+                        <p class="card-text">Rigorous maintenance protocols and advanced diagnostics ensuring aircraft reliability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-5 bg-white" aria-label="Customer testimonials">
+    <div class="container">
+        <h2 class="section-title">What Our Passengers Say</h2>
+        <p class="text-center lead mb-5">Real experiences from travelers who chose NAJM AIR LTD</p>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-lg testimonial-card">
+                    <div class="card-body p-4">
+                        <div class="text-center mb-3">
+                            <div class="star-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                        </div>
+                        <p class="card-text testimonial-content">"Exceptional service and genuine African warmth. The affordable luxury experience exceeded my expectations. The crew was attentive and the aircraft was immaculate."</p>
+                        <div class="testimonial-footer text-end">
+                            <strong>- Sarah Johnson</strong><br>
+                            <small class="text-muted">Business Traveler</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-lg testimonial-card">
+                    <div class="card-body p-4">
+                        <div class="text-center mb-3">
+                            <div class="star-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                        </div>
+                        <p class="card-text testimonial-content">"As a pilgrim, I felt safe and respected throughout my Hajj journey. The team's hospitality was truly remarkable. They handled everything with care and professionalism."</p>
+                        <div class="testimonial-footer text-end">
+                            <strong>- Ahmed Hassan</strong><br>
+                            <small class="text-muted">Pilgrim Traveler</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-lg testimonial-card">
+                    <div class="card-body p-4">
+                        <div class="text-center mb-3">
+                            <div class="star-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                        </div>
+                        <p class="card-text testimonial-content">"Seamless connectivity and beautiful destinations. NAJM AIR LTD made our family vacation unforgettable. The children loved the in-flight entertainment!"</p>
+                        <div class="testimonial-footer text-end">
+                            <strong>- Maria Rodriguez</strong><br>
+                            <small class="text-muted">Leisure Traveler</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact CTA -->
+<section id="contact" class="py-5" style="background: var(--primary-gradient); color: white;" aria-label="Contact call to action">
+    <div class="container text-center">
+        <h2 class="mb-4" style="font-family: 'NeverMindDisplay', sans-serif; font-weight: 700;">Ready to Start Your Journey?</h2>
+        <p class="lead mb-4" style="font-family: 'NeverMindDisplay', sans-serif; font-weight: 400;">
+            Experience affordable luxury with Africa's Star of the Skies. Contact us today to book your flight or learn more about our services.
+        </p>
+        <div class="cta-buttons">
+            <a href="{% url 'contact' %}" class="btn btn-light btn-lg me-3" style="font-family: 'NeverMindDisplay', sans-serif; font-weight: 600;">
+                <i class="fas fa-envelope me-2"></i>Get in Touch
+            </a>
+            <a href="{% url 'about' %}" class="btn btn-outline-light btn-lg me-3" style="font-family: 'NeverMindDisplay', sans-serif; font-weight: 600;">
+                <i class="fas fa-info-circle me-2"></i>Learn More
+            </a>
+            <a href="#" class="btn btn-light btn-lg" style="font-family: 'NeverMindDisplay', sans-serif; font-weight: 600;">
+                <i class="fas fa-phone me-2"></i>Call Now
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Additional JavaScript for enhanced homepage functionality
+document.addEventListener('DOMContentLoaded', function() {
+    // Animate statistics counters
+    function animateCounters() {
+        const counters = document.querySelectorAll('.stat-number');
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    counter.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    counter.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        });
+    }
+
+    // Intersection Observer for counter animation
+    const statsSection = document.querySelector('.bg-light');
+    if (statsSection) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        observer.observe(statsSection);
+    }
+
+    // Enhanced booking form validation
+    const bookingForm = document.getElementById('booking-form');
+    if (bookingForm) {
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const from = document.getElementById('from').value;
+            const to = document.getElementById('to').value;
+            const departure = document.getElementById('departure').value;
+            
+            if (!from || !to || !departure) {
+                showNotification('Please fill in all required fields', 'error');
+                return;
+            }
+            
+            if (from === to) {
+                showNotification('Departure and destination cannot be the same', 'error');
+                return;
+            }
+            
+            // Simulate successful booking search
+            showNotification('Searching for the best flights...', 'info');
+            setTimeout(() => {
+                showNotification('Great deals found! Redirecting to booking page...', 'success');
+                // In a real implementation, you would redirect to the booking page
+                // window.location.href = '/booking?from=' + from + '&to=' + to + '&departure=' + departure;
+            }, 1500);
+        });
+    }
+});
+</script>
+{% endblock %}
